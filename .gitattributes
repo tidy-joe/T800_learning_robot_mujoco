@@ -1,0 +1,8 @@
+# 机器人模型与网格资源：按二进制处理，避免换行符转换和 diff 噪音
+*.dae binary
+*.obj binary
+*.mtl binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.mnn binary
